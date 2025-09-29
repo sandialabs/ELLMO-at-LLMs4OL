@@ -1,0 +1,153 @@
+linguistic information
+modification types
+pre-modifiers
+post-modifiers
+indifferent modifiers
+pre-modifier
+modification
+post-modifier
+modification type
+indifferent
+modifier
+word order
+phrases
+MultiWordExpressions
+preposition phrases
+verb phrases
+noun phrases
+adjective phrases
+phrase types
+language
+clauses
+clausal arguments
+clausal argument
+clause
+predicate
+infinitive clause
+prepositional interrogative clause
+possessive infinitive clause
+interrogative clause
+subjunctive clause
+sentential clause
+prepositional gerund clause
+interrogative infinitive clause
+declarative clause
+gerund clause
+infinitive clauses
+interrogative clauses
+gerund clauses
+linguistic expressions
+words
+polarity
+yes
+no
+negatives
+affirmation
+negation
+negative polarity
+negative statement
+sentences
+linguistic structures
+meaning
+frequency
+usage
+Terms
+commonly used
+infrequently used
+frequency category
+rarely used
+everyday language
+frequencies
+language usage
+linguistics
+affix
+morpheme
+root
+base word
+word
+affixes
+prefix
+suffix
+infix
+transfix
+root word
+consonants
+vowels
+simulfix
+affixation
+zero morph
+phonetic change
+grammatical function
+prefixes
+suffixes
+infixes
+transfixes
+simulfixes
+zero morphs
+linguistic term
+gender
+categorization
+structure
+syntax
+languages
+genders
+linguistic systems
+masculine
+feminine
+neuter
+common gender
+other gender
+categories
+nouns
+pronouns
+parts of speech
+male
+female
+characteristics
+Neuter gender
+Common gender
+Other gender categories
+first person
+second person
+third person
+person
+entities
+category
+persons
+roles
+perspectives
+individuals
+communication
+aspect
+temporal structure
+actions
+events
+verbs
+action
+state
+time
+temporal nuances
+imperfective aspect
+ongoing
+completed
+perfective aspect
+inchoative
+beginning
+cessative
+end
+unaccomplished aspect
+aspects
+imperfective
+unaccomplished
+perfective
+temporal characteristics
+concepts
+term elements
+linguistic units
+syllables
+radicals
+elements
+bases
+morphological elements
+optional elements
+formation

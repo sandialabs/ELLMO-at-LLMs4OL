@@ -1,0 +1,5 @@
+openai
+pandas
+shirty
+tqdm
+scikit-learn

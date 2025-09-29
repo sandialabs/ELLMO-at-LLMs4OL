@@ -1,0 +1,14 @@
+# Environment
+.venv
+
+# Environment variables
+.env
+
+# Misc
+TaskA/models/bert_2class_scholarly
+TaskA/models/bert_2class_engineering
+TaskA/models/bert_3class_scholarly
+TaskA/models/bert_3class_engineering
+TaskA/models/results
+
+TaskA/output
