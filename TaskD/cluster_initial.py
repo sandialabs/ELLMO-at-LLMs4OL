@@ -1,8 +1,8 @@
 import argparse
 from openai import OpenAI
 import pandas as pd
-from shirty.client import ShirtyClient
 from tqdm import tqdm
+from litellm import completion
 
 # Set up command line argument parsing
 parser = argparse.ArgumentParser(description='Cluster terms using ShirtyClient.')
@@ -26,20 +26,10 @@ remaining_terms = terms[first_call_count:]  # Remaining terms for subsequent cal
 # Create the prompt for the first call
 first_terms_list = ' | '.join(terms[:first_call_count])  # First tenth of terms
 prompt = f'Cluster all of these terms. Give me what cluster every term would be in, use descriptive names for the clusters. Format it as "term | cluster" and return nothing else:\n{first_terms_list}'
+model="openai/meta-llama/Llama-3.2-90B-Vision-Instruct"
 
-# Initialize ShirtyClient with the provided API key
-client = ShirtyClient(api_key=args.api_key)
-completion = client.chat.completions.create(
-    model="meta-llama/Llama-3.2-90B-Vision-Instruct",
-    messages=[
-        {"role": "user", "content": prompt},
-    ],
-    timeout=300.0,
-    max_tokens=10000,
-)
+response = completion(model=model, messages=[{"role": "user", "content": prompt}]).choices[0].message.content
 
-# Get the response for the first call
-response = completion.choices[0].message.content.strip()
 
 # Write the output to a file
 output_filename = args.output_filename 

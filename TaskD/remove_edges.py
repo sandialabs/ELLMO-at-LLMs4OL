@@ -1,10 +1,11 @@
 import argparse
 from openai import OpenAI
 from sklearn.metrics import precision_score, recall_score, f1_score
-from shirty.client import ShirtyClient
+from litellm import completion
 from tqdm import tqdm
 import csv
 import pandas as pd
+import os
 
 # Set up command line argument parsing
 parser = argparse.ArgumentParser(description='Process some data.')
@@ -50,18 +51,9 @@ with open(filename, mode='w', newline='') as file:
                  f"Give ONLY the csv format back as Node1, EdgeType, Node2, probability. " \
                  f"Use no extra words and make sure it is in valid csv form."
 
-        # Initialize ShirtyClient with the provided API key
-        client = ShirtyClient(api_key=args.api_key)
-        completion = client.chat.completions.create(
-            model="meta-llama/Llama-3.2-90B-Vision-Instruct",
-            messages=[
-                {"role": "user", "content": prompt},
-            ],
-            timeout=300.0,
-            max_tokens=10000,
-        )
+        model="openai/meta-llama/Llama-3.2-90B-Vision-Instruct"
 
-        response = completion.choices[0].message.content.strip()
+        response = completion(model=model, messages=[{"role": "user", "content": prompt}]).choices[0].message.content
 
         # Split the string into rows based on the newline character
         data_rows = response.strip().split('\n')
